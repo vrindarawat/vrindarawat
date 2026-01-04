@@ -1,6 +1,6 @@
 
 # 💫 About Me:
-🔭 I’m currently working on:<br>Data Science & Python projects<br>Web development (HTML, CSS, JavaScript)<br>Academic problem-solving in Mathematics & Computer Science<br><br>👯 I’m looking to collaborate on:<br>Beginner to Web development.<br>Python-based applications.<br>Educational or open-source projects.<br><br>🤝 I’m looking for help with:<br>Advanced Data Science concepts<br>and projects to web development.<br><br><br>🌱 I’m currently learning:<br>Data Science & Analytics<br>Python for Data Analysis<br>SQL & Database concepts<br><br>⚡ Fun fact:<br>I enjoy solving math problems as much as building websites 😄
+🔭 I’m currently working on:<br> Python projects Web development (HTML, CSS, JavaScript)<br>Academic problem-solving in Mathematics & Computer Science<br><br>👯 I’m looking to collaborate on:<br>Beginner to Web development..<br>Educational or open-source projects.<br><br>🤝 I’m looking for help with:<br>Advanced Data Science concepts<br>and projects to web development.<br><br><br>🌱 I’m currently learning:<br>Data Science & Analytics<br>Python for Data Analysis<br>SQL & Database concepts<br><br>⚡ Fun fact:<br>I enjoy solving math problems as much as building websites 😄
 
 
 # 💻 Tech Stack:
